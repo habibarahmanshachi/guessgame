@@ -1,0 +1,109 @@
+/* ---------------- Base Styles (common to all pages) ---------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 340px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Inputs */
+input, select {
+    margin: 10px 0;
+    padding: 12px;
+    width: 90%;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0,123,255,0.4);
+    outline: none;
+}
+
+/* Button (Gradient style for all pages) */
+button {
+    margin-top: 12px;
+    padding: 12px;
+    width: 95%;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(45deg, #ff6a00, #ee0979); /* vibrant gradient */
+    transition: transform 0.2s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    background: linear-gradient(45deg, #ee0979, #ff6a00); /* hover gradient flip */
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Result text */
+p {
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------- Page Specific Backgrounds ---------------- */
+
+/* Login Page */
+body.login-page {
+    background: linear-gradient(135deg, #74ebd5, #9face6); /* purple-blue gradient */
+}
+
+/* Register Page */
+body.register-page {
+    background: linear-gradient(135deg, #6dd5ed, #2193b0); /* teal-blue gradient */
+}
+
+/* Calculator Page */
+body.calculator-page {
+    background: linear-gradient(135deg, #f7971e, #ffd200); /* orange-yellow gradient */
+}
